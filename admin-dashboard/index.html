@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.2.96/css/materialdesignicons.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar layout using grid internally if needed, or flexbox-->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="mdi mdi-view-dashboard"></span>
+                <h1>Dashboard</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#"><span class="mdi mdi-home"></span> Home</a></li>
+                    <li><a href="#"><span class="mdi mdi-account-box"></span> Profile</a></li>
+                    <li><a href="#"><span class="mdi mdi-message"></span> Messages</a></li>
+                    <li><a href="#"><span class="mdi mdi-clock-time-four"></span> History</a></li>
+                    <li><a href="#"><span class="mdi mdi-file-multiple"></span> Tasks</a></li>
+                    <li><a href="#"><span class="mdi mdi-account-group"></span> Communities</a></li>
+                </ul>
+                <ul class="settings-menu">
+                    <li><a href="#"><span class="mdi mdi-cog"></span> Settings</a></li>
+                    <li><a href="#"><span class="mdi mdi-help-box"></span> Support</a></li>
+                    <li><a href="#"><span class="mdi mdi-shield-check"></span> Privacy</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Header layout using grid -->
+        <header class="header">
+            <div class="search-bar">
+                <span class="mdi mdi-magnify"></span>
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="user-info">
+                <span class="mdi mdi-bell-ring-outline"></span>
+                <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar-small">
+                <span class="username">Morgan Oakley</span>
+            </div>
+            <div class="greeting">
+                <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar-large">
+                <div class="greeting-text">
+                    <p>Hi there,</p>
+                    <h2>Morgan (@morgan)</h2>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button>New</button>
+                <button>Upload</button>
+                <button>Share</button>
+            </div>
+        </header>
+
+        <!-- Main layout using grid -->
+        <main class="main-content">
+            <section class="projects">
+                <h3>Your Projects</h3>
+                <div class="projects-grid">
+                    <div class="card">
+                        <h4>Super Cool Project</h4>
+                        <p>Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Less Cool Project</h4>
+                        <p>Nullam condimentum dictum sapien. Nunc elementum aliquet lacus ac accumsan.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Impossible App</h4>
+                        <p>In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a placerat velit sagittis id.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Easy Peasy App</h4>
+                        <p>Etiam vitae nibh mi. Aliquam nec tellus ac ex interdum tristique.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Ad Blocker</h4>
+                        <p>Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel, pharetra hendrerit felis.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Money Maker</h4>
+                        <p>Praesent convallis, porttitor volutpat volutpat, massa eros vulputate lorem, ac auctor mauris magna eu orci.</p>
+                        <div class="card-icons">
+                            <span class="mdi mdi-star-plus-outline"></span>
+                            <span class="mdi mdi-eye-plus-outline"></span>
+                            <span class="mdi mdi-source-branch"></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="side-content">
+                <section class="announcements">
+                    <h3>Announcements</h3>
+                    <div class="announcements-container card box">
+                        <div class="announcement">
+                            <h5>Site Maintenance</h5>
+                            <p>Vestibulum condimentum tellus lacus, in accumsan elit maximus ac.</p>
+                        </div>
+                        <hr>
+                        <div class="announcement">
+                            <h5>Community Share Day</h5>
+                            <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero.</p>
+                        </div>
+                        <hr>
+                        <div class="announcement">
+                            <h5>Updated Privacy Policy</h5>
+                            <p>Phasellus efficitur nisi eget elit consectetur, eget condimentum ante auctor.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="trending">
+                    <h3>Trending</h3>
+                    <div class="trending-container card box">
+                        <div class="trending-item">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Tegan" class="avatar-small">
+                            <div class="trending-info">
+                                <h6>@tegan</h6>
+                                <p>World Peace Builder</p>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Morgan" class="avatar-small">
+                            <div class="trending-info">
+                                <h6>@morgan</h6>
+                                <p>Super Cool Project</p>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Kendall" class="avatar-small">
+                            <div class="trending-info">
+                                <h6>@kendall</h6>
+                                <p>Life Changing App</p>
+                            </div>
+                        </div>
+                        <div class="trending-item">
+                            <img src="https://i.pravatar.cc/150?img=4" alt="Alex" class="avatar-small">
+                            <div class="trending-info">
+                                <h6>@alex</h6>
+                                <p>No Traffic Maker</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
